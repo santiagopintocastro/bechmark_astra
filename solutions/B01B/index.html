@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Salto</title>
+  <style>
+    * { box-sizing:border-box }
+    body {
+      margin:0; height:100vh; height:100dvh;
+      display:grid; grid-template-rows:minmax(0,1fr) auto; justify-items:center;
+      padding:0 0 max(env(safe-area-inset-bottom),4vh);
+      background:radial-gradient(ellipse at 50% 44%, #fffdf6 0%, #f6f2e9 52%, #e1e3df 100%);
+      font-family:system-ui,sans-serif;
+    }
+    main {
+      width:100%; height:100%; min-height:0; grid-template-rows:minmax(0,1fr);
+      display:grid;place-items:end center;
+    }
+    .scene { position:relative; height:min(100%,154.44vw); aspect-ratio:900/1390;
+      max-height:154.44vw; align-self:end }
+    canvas { position:absolute; inset:0; display:block; width:100%; height:100% }
+    .shadow {
+      position:absolute; left:15%; width:70%; top:92.4%; height:6.7%;
+      background:radial-gradient(ellipse, #65483059, #61452a1c 49%, transparent 70%);
+    }
+    .contact {
+      position:absolute; top:95%; left:27%; width:21%; height:2.4%;
+      background:radial-gradient(ellipse, #41291be0, transparent 70%);
+    }
+    .contact.far { left:46%; width:27%; top:93.7% }
+    button {
+      display:inline-flex;align-items:center;justify-content:center;gap:12px;
+      padding:0 36px;height:clamp(44px,7vh,60px);min-width:158px;
+      border:1px solid #142334; border-radius:40px;
+      background:#23344b;color:#fff;font:650 17px system-ui,sans-serif;
+      box-shadow:0 4px 0 #101e2d,0 10px 24px #17223725;
+      cursor:pointer; touch-action:manipulation; transition:transform .12s,background .16s;
+    }
+    button:hover:enabled { background:#314864; transform:translateY(-2px) }
+    button:active:enabled { transform:translateY(3px) }
+    button:focus-visible { outline:3px solid #df600c;outline-offset:6px }
+    button:disabled { cursor:default; background:#425165 }
+    svg { stroke:#ff963e;fill:none;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round }
+    #error { position:fixed;top:15%;text-align:center }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="scene">
+      <div class="shadow"></div><div class="contact"></div><div class="contact far"></div>
+      <canvas width="900" height="1390" aria-label="Personaje con gafas de aviador y mochila"></canvas>
+    </div>
+  </main>
+  <button type="button" disabled>
+    <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 10 12 3 19 10 M5 19 12 12 19 19"/></svg>
+    Saltar
+  </button>
+  <p id="error" role="alert"></p>
+  <script src="rig.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
