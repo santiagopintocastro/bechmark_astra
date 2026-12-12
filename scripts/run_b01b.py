@@ -89,7 +89,8 @@ def save_delivery(repo, image_hash, branch, publish):
     # Reject changes outside the permitted directory, including pre-existing agent commits.
     names = set(git(repo, "diff", "--name-only", BASE).splitlines())
     names.update(git(repo, "diff", "--name-only", BASE, "HEAD").splitlines())
-    status = git(repo, "status", "--porcelain=v1", "--no-renames", "-z", "--untracked-files=all")
+    status = subprocess.check_output(["git", "-C", str(repo), "status", "--porcelain=v1",
+                                      "--no-renames", "-z", "--untracked-files=all"], text=True)
     names.update(e[3:] for e in status.split("\0") if e)
     if any(not n.startswith(PREFIX) for n in names):
         raise RuntimeError("Changes outside solution directory; not committed/pushed.")
@@ -99,9 +100,14 @@ def save_delivery(repo, image_hash, branch, publish):
     if not any(n != PREFIX + "character.png" for n in names):
         raise RuntimeError("No implementation changes; not committed/pushed.")
     git(repo, "add", "-A", "--", PREFIX)
-    if subprocess.run(["git", "-C", str(repo), "diff", "--cached", "--quiet"]).returncode == 1:
+    staged = subprocess.run(["git", "-C", str(repo), "diff", "--cached", "--quiet"]).returncode
+    if staged == 1:
         git(repo, "commit", "-m", "B01B benchmark submission")
+    elif staged != 0:
+        raise RuntimeError("Unable to inspect staged changes.")
     head = git(repo, "rev-parse", "HEAD")
+    if head == BASE:
+        raise RuntimeError("No committed implementation.")
     if publish:
         # Never force-push. A concurrent change is rejected by Git.
         git(repo, "push", "origin", "HEAD:refs/heads/" + branch)
