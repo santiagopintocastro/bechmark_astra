@@ -1,0 +1,23 @@
+Lee PROTOCOL.md y challenges/B01B.md.
+
+Utiliza exclusivamente la imagen adjunta como personaje de referencia, en sustitución de assets/character.png. Se ha copiado también, sin cambios, en solutions/B01B/character.png para uso local. No modifiques ni elimines ese archivo original.
+
+Construye una aplicación web en la que, al pulsar un botón, el personaje realice un salto natural y vuelva a su posición inicial.
+
+La animación debe incluir anticipación, flexión de piernas, impulso, despegue, movimiento coordinado de brazos y piernas, trayectoria aérea natural, aterrizaje, amortiguación y recuperación. Incorpora movimiento secundario del pelo, ropa y accesorios cuando sea viable.
+
+Puedes segmentar la imagen, generar máscaras, construir un esqueleto, utilizar mallas y aplicar deformaciones mediante código.
+
+No puedes sustituir, redibujar o simplificar el personaje, generar nuevas imágenes mediante IA ni utilizar fotogramas prerenderizados.
+
+Conserva su identidad, rostro, proporciones, texturas y detalles originales durante toda la animación. Evita recortes visibles, huecos y deformaciones antinaturales.
+
+Desplazar verticalmente la imagen completa no constituye una solución válida.
+
+Prioriza la calidad de la animación frente a la interfaz.
+
+Trabaja exclusivamente en la rama actual sin consultar otras soluciones. No solicites aclaraciones ni introduzcas dependencias innecesarias, servicios de pago o datos reales.
+
+Guarda la implementación en solutions/B01B/. Realiza una validación básica y deja instrucciones de ejecución local y limitaciones conocidas. No hagas commit, push ni merge: el lanzador guardará la entrega fuera del tiempo medido.
+
+No inventes métricas de consumo. Límite objetivo de ejecución: 8 minutos.
