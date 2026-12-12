@@ -1,0 +1,53 @@
+{
+  "challenge": "B01B",
+  "source": "Operator-provided CLI runner summary; raw traces not independently inspected",
+  "client_version": "codex-cli 0.177.3",
+  "reasoning_effort": "high",
+  "baseline_sha": "65afe5f33318134f4db5e367428bfb63bd643b9b",
+  "image_sha256": "1c5a3acccbbb4ed6e6299ec28e2e3778edeaf9ab3cafd37289ab1510d9cee2c9",
+  "verified_shared_image_git_blob": "f41c906a2057e663dcedc781712eb8642a3ca959",
+  "runs": [
+    {
+      "model_selected": "gpt-6.2-astra",
+      "model_reported": null,
+      "status": "completed",
+      "wall_seconds": 459.987,
+      "input_tokens": 1036848,
+      "cached_input_tokens": 983168,
+      "output_tokens": 17875,
+      "reasoning_tokens": null,
+      "total_tokens": 1054723,
+      "usage_complete": true,
+      "submission_sha": "c200a90a593d3defc521702ba238ea6201849726",
+      "published": true,
+      "quota_before": null,
+      "quota_after": null,
+      "tool_calls": null,
+      "quality_score": null
+    },
+    {
+      "model_selected": "gpt-6.3-astra",
+      "model_reported": null,
+      "status": "completed",
+      "wall_seconds": 431.035,
+      "input_tokens": 1430503,
+      "cached_input_tokens": 1390592,
+      "output_tokens": 15262,
+      "reasoning_tokens": null,
+      "total_tokens": 1445765,
+      "usage_complete": true,
+      "submission_sha": "1f65f1d64b1e28e1db2228df3f28f782b5b8ce0c",
+      "published": true,
+      "quota_before": null,
+      "quota_after": null,
+      "tool_calls": null,
+      "quality_score": null
+    }
+  ],
+  "limitations": [
+    "One matched pair; exploratory.",
+    "Quota and reasoning tokens not available.",
+    "Candidate-reported tests not independently executed; visual evaluation pending.",
+    "Invalid earlier 6.2 attempt excluded due to missing reference image."
+  ]
+}
