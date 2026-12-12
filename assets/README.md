@@ -1,0 +1,1 @@
+Original synthetic flat raster fixture created for this benchmark. Transparent background, 320x440, front-facing neutral pose. No layers, rig or vector source supplied. Both candidates must use these identical bytes.
