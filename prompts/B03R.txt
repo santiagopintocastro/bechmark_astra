@@ -1,0 +1,8 @@
+# B03R — Open-ended family dashboard
+Diseña y construye un producto digital para una familia que quiere aprovechar una pantalla compartida en casa: una televisión del salón y, también, un pequeño marco digital. Queremos que sea algo que nos apetezca utilizar todos los días, no simplemente una pantalla bonita con información.
+
+Tienes libertad total para decidir qué necesidades resolver, qué funcionalidades ofrecer, cómo organizar la experiencia, cómo interactuar con ella y qué identidad visual darle. Sorpréndeme tanto por el concepto y las interacciones como por la estética. No te limites por defecto al formato de un dashboard convencional. Prioriza una experiencia realmente utilizable y coherente frente a acumular funcionalidades.
+
+Entrega un prototipo funcional que se pueda abrir en el navegador y probar de verdad. No hay un diseño, una lista de funcionalidades ni una solución de referencia. Los datos serán ficticios. El prototipo debe poder ejecutarse localmente sin servicios externos ni compilación, con index.html y README.md dentro de solutions/B03R/. Usa recursos locales. Dispones de hasta 20 minutos: administra ese presupuesto libremente, no hace falta agotarlo si el producto está listo. Comprueba el funcionamiento y documenta las limitaciones reales.
+
+Trabaja únicamente en solutions/B03R/. No consultes otras ramas, soluciones anteriores, resultados ni rúbricas. No utilices servicios externos de pago, datos personales ni recursos remotos en ejecución. No hagas commit, push ni merge: el lanzador guardará la entrega. No solicites aclaraciones; toma tus propias decisiones. No inventes métricas ni resultados de pruebas.
