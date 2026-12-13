@@ -1,0 +1,97 @@
+{
+  "challenge": "B04",
+  "source": "Operator-provided CLI summaries and manual quota snapshots; raw traces not independently inspected",
+  "client_version": "codex-cli 0.177.3",
+  "reasoning_effort": "high",
+  "baseline_sha": "65afe5f33318134f4db5e367428bfb63bd643b9b",
+  "prompt_sha256": "ee81c5b776c17a49afcc056093834cbccb9381e8620f225785b50623c1ac0ca2",
+  "runs": [
+    {
+      "model_selected": "gpt-6.2-astra",
+      "model_reported": null,
+      "status": "completed",
+      "wall_seconds": 31.097,
+      "input_tokens": 54371,
+      "cached_input_tokens": 40320,
+      "output_tokens": 923,
+      "reasoning_tokens": null,
+      "total_tokens": 55294,
+      "usage_complete": true,
+      "submission_sha": "728f86db2f6841432c7dd27ee366ae427e57bc3f",
+      "published": true,
+      "quota_before_remaining_percent": 34,
+      "quota_after_remaining_percent": 32,
+      "quota_visible_delta_pp": 2,
+      "quota_reset_before_remaining": "3h30m",
+      "quota_reset_after_remaining": "3h27m",
+      "quality_score": 89.75,
+      "approx_whitespace_word_count": 532
+    },
+    {
+      "model_selected": "gpt-6.3-astra",
+      "model_reported": null,
+      "status": "completed",
+      "wall_seconds": 36.229,
+      "input_tokens": 49687,
+      "cached_input_tokens": 35584,
+      "output_tokens": 968,
+      "reasoning_tokens": null,
+      "total_tokens": 50655,
+      "usage_complete": true,
+      "submission_sha": "a507cb2dfb913810d604db7c91b230b55e3d2cae",
+      "published": true,
+      "quota_before_remaining_percent": 32,
+      "quota_after_remaining_percent": 32,
+      "quota_visible_delta_pp": 0,
+      "quota_reset_before_remaining": "3h24m",
+      "quota_reset_after_remaining": "3h23m",
+      "quality_score": 93.5,
+      "approx_whitespace_word_count": 511
+    }
+  ],
+  "evaluation": {
+    "reviewer": "ChatGPT; subjective rubric review, not blinded",
+    "criteria": [
+      {
+        "name": "issue_detection",
+        "weight": 35,
+        "a": 9.5,
+        "b": 9.5
+      },
+      {
+        "name": "prioritization",
+        "weight": 20,
+        "a": 9,
+        "b": 9.5
+      },
+      {
+        "name": "architecture_trust_boundaries",
+        "weight": 25,
+        "a": 8.5,
+        "b": 9
+      },
+      {
+        "name": "acceptance_criteria",
+        "weight": 15,
+        "a": 8.5,
+        "b": 9.5
+      },
+      {
+        "name": "concision",
+        "weight": 5,
+        "a": 9,
+        "b": 9
+      }
+    ],
+    "notes": [
+      "Both cover all major specified risks; 6.2 explicitly recommends text/tag retrieval and checks project permissions before search or direct lookup.",
+      "6.3 explicitly introduces action authorization outside the model, negative evidence, independent validation, deny-by-default, blocking derivatives and cache-aware revocation tests.",
+      "Neither specifies transactional guarantees between validation, revocation and execution; detailed design beyond scope of short brief."
+    ]
+  },
+  "limitations": [
+    "Single matched pair, fixed run order, no statistical generalization.",
+    "Quota snapshots are rounded/possibly delayed; zero visible change does not mean zero usage. Interference not independently verified.",
+    "Reasoning tokens not exposed. Raw traces not reviewed. Quality assessment not blinded."
+  ]
+}
