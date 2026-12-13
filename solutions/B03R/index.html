@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f5eb">
+  <title>Relevo · El tablón de casa</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="art.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="mast"><div class="wrap mast-inner">
+    <div class="brand"><svg class="brand-mark" aria-hidden="true" width="39" height="39" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48"><rect x="1" y="1" width="46" height="46" rx="13" fill="#263e30"/><g fill="#e1ed95"><path d="M7.5 22 18 12l10.5 10v12h-7v-8h-6v8h-8z"/><path d="m23 15 7-6.5 11 10.3v14h-7.5v-12z"/></g></svg><span>Relevo</span></div>
+    <div class="house">Casa Oliva</div>
+    <div class="mast-actions"><span class="clock"><i></i><time id="clock"></time></span>
+    <button id="frame" class="outline"><span data-icon="frame"></span><span id="frameLabel">Modo marco</span></button>
+    <button id="full" class="icon-btn" aria-label="Pantalla completa" title="Pantalla completa"><span data-icon="full"></span></button></div>
+  </div></header>
+  <main class="wrap">
+    <section class="intro"><div><div class="eyebrow date"><span class="date-line"></span><span id="date"></span></div>
+    <h1>El tablón de casa<span>.</span></h1></div>
+    <button class="primary" id="new"><span data-icon="plus"></span>Dejar un recado</button></section>
+    <section class="poster" aria-label="Recado destacado">
+      <div class="hero-copy"><div class="feature-tag"><span data-icon="spark"></span> EN PRIMER PLANO</div>
+        <h2 id="heroTitle"></h2><p id="heroDesc"></p>
+        <div class="hero-meta" id="heroMeta"></div>
+        <button id="heroAction" class="primary"></button>
+      </div>
+      <div class="hero-art"><canvas id="scene" aria-hidden="true"></canvas>
+      <div class="slide-control"><button id="prev" title="Recado anterior" aria-label="Recado anterior"><span data-icon="left"></span></button><span id="counter"></span><button id="next" title="Recado siguiente" aria-label="Recado siguiente"><span data-icon="right"></span></button></div></div>
+    </section>
+    <section class="board"><div class="board-head"><h2>Más en el tablón <span id="count"></span></h2>
+      <div class="filter"><span data-icon="filter"></span><select id="filter" aria-label="Filtrar los demás recados por estado"><option value="all">Todos los estados</option><option value="open">Por hacer</option><option value="doing">En marcha</option><option value="done">Hechos</option></select><span data-icon="down"></span></div>
+    </div><div id="cards" class="cards"></div></section>
+    <footer><span class="foot-brand"><span data-icon="check"></span><span id="saveState"></span></span><span class="foot-keys"><kbd>←</kbd><kbd>→</kbd> Cambiar recado <span class="key-gap"></span><kbd>Tab</kbd> Navegar</span></footer>
+  </main>
+  <dialog id="dialog"><div class="dialog-shell"><button class="dialog-close icon-btn" id="close" aria-label="Cerrar"><span data-icon="x"></span></button><div id="dialogBody"></div></div></dialog>
+  <div id="status" role="status" aria-live="polite"></div>
+</body></html>
