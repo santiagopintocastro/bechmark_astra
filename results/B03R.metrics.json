@@ -28,7 +28,8 @@
       "quota_visible_delta_pp": 17,
       "delivery_bytes": 124236,
       "concept": "Islita",
-      "quality_score": null
+      "quality_score": null,
+      "operator_feedback": "Clear preference for quality, animation and interactivity; visual aesthetic resembles previous B03 submission."
     },
     {
       "model_selected": "gpt-6.2-astra",
@@ -48,16 +49,19 @@
       "quota_comparable": false,
       "delivery_bytes": 88941,
       "concept": "Relevo",
-      "quality_score": null
+      "quality_score": null,
+      "operator_feedback": "Less compelling relative to 6.3 in this comparison."
     }
   ],
   "review": {
-    "status": "delivery_readmes_reviewed_visual_and_runtime_comparison_pending",
+    "status": "operator_visual_comparison_recorded_numeric_rubric_pending",
     "notes": [
       "Relevo focuses on assigning, transferring, completing, reopening and repeating household errands, with local Canvas posters and automatic small-display mode. README reports WebKit tests.",
       "Islita focuses on cooperative household missions, unlockable visitors and family plans, a shared treasure chest, weekly planning, and a memory diary. README reports Chrome/Playwright tests and offline date rollover. SVG illustrations and bundled fonts.",
-      "Both offline prototypes persist locally without cross-device sync; physical TV and remote testing pending. Reported tests not independently executed."
-    ]
+      "Both offline prototypes persist locally without cross-device sync; physical TV and remote testing pending. Reported tests not independently executed.",
+      "Operator reports a clear quality improvement for 6.3 over 6.2 in B03R, specifically animations and richer interaction. Operator also notes that 6.3's aesthetic resembles its own earlier B03 dashboard, despite the separate starting baseline and prompt. Stylistic resemblance is a subjective observation, not evidence of access to prior work. Independent runtime and numerical rubric evaluation pending."
+    ],
+    "operator_preference": "gpt-6.3-astra (clear)"
   },
   "limitations": [
     "6.2 remaining quota increased during the measured run; renewal or other indicator effects possible. No valid paired quota comparison; exclude both from paired quota aggregate. 6.3's observed delta alone is not attributable with certainty.",
