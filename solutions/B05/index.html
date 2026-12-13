@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf9f5">
+  <title>Sobremesa · Un rato sin móvil</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="estilo.css">
+  <script defer src="ilustracion.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <svg aria-hidden="true" class="defs" xmlns="http://www.w3.org/2000/svg"><defs>
+    <symbol id="sun" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><circle cx="16" cy="16" r="5.7"/><path d="M16 2v3m0 22v3M2 16h3m22 0h3M6 6l2.4 2.4m15.2 15.2L26 26M6 26l2.4-2.4M23.6 8.4L26 6"/></g></symbol>
+    <symbol id="house" viewBox="0 0 24 24"><path d="m3 10 9-7 9 7M5 9v11h5v-6h4v6h5V9"/></symbol>
+    <symbol id="history" viewBox="0 0 24 24"><path d="M3 11a9 9 0 1 1 2.5 7M3 5v6h6m3-4v5l3 2"/></symbol>
+    <symbol id="meal" viewBox="0 0 24 24"><path d="M4 3v5a3 3 0 0 0 6 0V3M7 3v18m12 0V3c-3 1-5 5-5 10h5"/></symbol>
+    <symbol id="coffee" viewBox="0 0 24 24"><path d="M3 9h13v6a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5zm13 1h2a3 3 0 0 1 0 6h-2M6 3l1 3m4-3 1 3"/></symbol>
+    <symbol id="moon" viewBox="0 0 24 24"><path d="M20 14A9 9 0 0 1 10 3 9 9 0 1 0 20 14zM17 3v4m-2-2h4"/></symbol>
+    <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="leaf" viewBox="0 0 24 24"><path d="M4 20c0-7 4-12 13-15M5 16C1 7 11 3 21 3c-1 10-5 17-16 13z"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+    <symbol id="check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="basket" viewBox="0 0 24 24"><path d="M3 10h18l-3 10H6zm4 0 5-7 5 7m-7 3v4m4-4v4"/></symbol>
+  </defs></svg>
+  <header><div class="topbar">
+    <a class="brand" href="#inicio" aria-label="Sobremesa, inicio"><svg aria-hidden="true"><use href="#sun"/></svg>Sobremesa</a>
+    <nav aria-label="Principal">
+      <a href="#inicio" id="nav-home"><svg class="icon"><use href="#house"/></svg>Mi espacio</a>
+      <a href="#historial" id="nav-history"><svg class="icon"><use href="#history"/></svg>Historial</a>
+    </nav>
+  </div></header>
+  <main>
+    <p id="storage-note" class="notice" role="status" hidden></p>
+    <div id="home">
+      <section class="hero" aria-labelledby="headline"><div class="hero-copy">
+        <h1 id="headline">Menos móvil.<br><em>Más sobremesa.</em></h1>
+        <p>Dejad los móviles en la cesta y elegid un rato<br class="wide-break"> para estar juntos.</p>
+      </div><canvas id="art" width="1000" height="600" role="img" aria-label="Dos móviles en una cesta de mimbre junto a una taza y un jarrón con hojas."></canvas></section>
+      <div id="setup" class="layout">
+        <section class="panel setup">
+          <h2>Preparad vuestro rato</h2>
+          <fieldset><legend><span class="step">1</span> Elegid un momento</legend>
+            <div class="moments" id="moments"></div>
+          </fieldset>
+          <fieldset><legend><span class="step">2</span> Marcad la duración</legend>
+            <div class="durations" id="durations"></div>
+          </fieldset>
+        </section>
+        <aside class="agreement">
+          <div class="overline"><svg class="icon"><use href="#leaf"/></svg> Vuestro acuerdo</div>
+          <h2 id="summary-moment"></h2>
+          <p class="time-chip"><svg class="icon"><use href="#clock"/></svg><span id="summary-time"></span> sin móvil</p>
+          <p class="idea" id="summary-idea"></p>
+          <button class="primary" id="start">Empezar el rato <svg class="icon"><use href="#arrow"/></svg></button>
+        </aside>
+      </div>
+      <section id="session" class="session panel" hidden></section>
+    </div>
+    <section id="history-page" class="history-page" hidden><h1>Nuestro historial</h1>
+      <p class="muted">Los ratos que habéis guardado en este navegador.</p>
+      <div id="records"></div>
+    </section>
+    <p role="status" id="feedback" class="sr"></p>
+  </main>
+</body></html>
