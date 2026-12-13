@@ -1,0 +1,66 @@
+{
+  "challenge": "B03R",
+  "source": "Operator-provided CLI summaries; submission trees and READMEs reviewed",
+  "client_version": "codex-cli 0.177.3",
+  "reasoning_effort": "high",
+  "baseline_sha": "65afe5f33318134f4db5e367428bfb63bd643b9b",
+  "prompt_sha256": "0e24297e408418d30a4ff8355242e74fe42a630332defac7772569696b8b6dbc",
+  "timeout_seconds": 1200,
+  "run_order": [
+    "6.3",
+    "6.2"
+  ],
+  "runs": [
+    {
+      "model_selected": "gpt-6.3-astra",
+      "status": "completed",
+      "wall_seconds": 1144.232,
+      "input_tokens": 2844507,
+      "cached_input_tokens": 2798080,
+      "output_tokens": 39843,
+      "reasoning_tokens": null,
+      "total_tokens": 2884350,
+      "usage_complete": true,
+      "submission_sha": "30906eebd81ff54e33e5a81da4c8d91eaccc8d19",
+      "published": true,
+      "quota_before_remaining_percent": 59,
+      "quota_after_remaining_percent": 42,
+      "quota_visible_delta_pp": 17,
+      "delivery_bytes": 124236,
+      "concept": "Islita",
+      "quality_score": null
+    },
+    {
+      "model_selected": "gpt-6.2-astra",
+      "status": "completed",
+      "wall_seconds": 966.886,
+      "input_tokens": 2451081,
+      "cached_input_tokens": 2419456,
+      "output_tokens": 40691,
+      "reasoning_tokens": null,
+      "total_tokens": 2491772,
+      "usage_complete": true,
+      "submission_sha": "77dc14d33d3d6b5b00bb74b6ef191a68832dd504",
+      "published": true,
+      "quota_before_remaining_percent": 42,
+      "quota_after_remaining_percent": 52,
+      "quota_visible_delta_pp": null,
+      "quota_comparable": false,
+      "delivery_bytes": 88941,
+      "concept": "Relevo",
+      "quality_score": null
+    }
+  ],
+  "review": {
+    "status": "delivery_readmes_reviewed_visual_and_runtime_comparison_pending",
+    "notes": [
+      "Relevo focuses on assigning, transferring, completing, reopening and repeating household errands, with local Canvas posters and automatic small-display mode. README reports WebKit tests.",
+      "Islita focuses on cooperative household missions, unlockable visitors and family plans, a shared treasure chest, weekly planning, and a memory diary. README reports Chrome/Playwright tests and offline date rollover. SVG illustrations and bundled fonts.",
+      "Both offline prototypes persist locally without cross-device sync; physical TV and remote testing pending. Reported tests not independently executed."
+    ]
+  },
+  "limitations": [
+    "6.2 remaining quota increased during the measured run; renewal or other indicator effects possible. No valid paired quota comparison; exclude both from paired quota aggregate. 6.3's observed delta alone is not attributable with certainty.",
+    "Separate exploratory variant from B03 with a different prompt and time budget. Single run per model. No independent visual evaluation yet."
+  ]
+}
