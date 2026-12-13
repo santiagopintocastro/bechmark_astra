@@ -1,0 +1,67 @@
+{
+  "challenge": "B03",
+  "source": "Operator-provided CLI summaries and manual quota snapshots; submission files and READMEs reviewed at reported commits; raw traces not independently inspected",
+  "client_version": "codex-cli 0.177.3",
+  "reasoning_effort": "high",
+  "baseline_sha": "65afe5f33318134f4db5e367428bfb63bd643b9b",
+  "prompt_sha256": "06798d87a449f3c528d2fcda90f9f92b74d6cdf03346dfd58430c02c38215fbd",
+  "run_order": [
+    "6.3",
+    "6.2"
+  ],
+  "runs": [
+    {
+      "model_selected": "gpt-6.3-astra",
+      "model_reported": null,
+      "status": "completed",
+      "wall_seconds": 463.966,
+      "input_tokens": 961842,
+      "cached_input_tokens": 943232,
+      "output_tokens": 18727,
+      "reasoning_tokens": null,
+      "total_tokens": 980569,
+      "usage_complete": true,
+      "submission_sha": "cc57bca75e8072a997a067ec3e35766cb0c08ed2",
+      "published": true,
+      "quota_before_remaining_percent": 32,
+      "quota_after_remaining_percent": 25,
+      "quota_visible_delta_pp": 7,
+      "quota_reset_before_remaining": "3h23m",
+      "quota_reset_after_remaining": "3h3m",
+      "quality_score": null,
+      "operator_feedback": "Attractive illustration and notes; otherwise conventional single panel, weekly agenda without full month view, no new task creation, conventional messages."
+    },
+    {
+      "model_selected": "gpt-6.2-astra",
+      "model_reported": null,
+      "status": "completed",
+      "wall_seconds": 443.973,
+      "input_tokens": 818344,
+      "cached_input_tokens": 802176,
+      "output_tokens": 17287,
+      "reasoning_tokens": null,
+      "total_tokens": 835631,
+      "usage_complete": true,
+      "submission_sha": "9299f5fd3bb330d65dd72217623b1b2a5c6418b1",
+      "published": true,
+      "quota_before_remaining_percent": 25,
+      "quota_after_remaining_percent": 10,
+      "quota_visible_delta_pp": 15,
+      "quota_reset_before_remaining": "3h2m",
+      "quota_reset_after_remaining": "2h53m",
+      "quality_score": null
+    }
+  ],
+  "review": {
+    "status": "pending_visual_comparison",
+    "notes": [
+      "6.2 Órbita: three locally generated planetary SVG landscapes, switchable; README describes day selection, task completion, message creation, local persistence, keyboard and fullscreen. Chrome visual review reported blocked.",
+      "6.3 Casa Brisa: locally generated Mediterranean SVG landscape and portraits; README describes day selection, task completion, message creation, local persistence, keyboard and fullscreen.",
+      "Neither README claims monthly calendar or new task creation. Those were not explicit requirements."
+    ]
+  },
+  "limitations": [
+    "Manual quota indicator may be rounded or delayed; other use not independently excluded; not a direct measure of token cost.",
+    "One matched pair. Quality scores pending visual and functional review; README claims not independently tested."
+  ]
+}
