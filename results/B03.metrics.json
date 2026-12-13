@@ -29,7 +29,7 @@
       "quota_reset_before_remaining": "3h23m",
       "quota_reset_after_remaining": "3h3m",
       "quality_score": null,
-      "operator_feedback": "Attractive illustration and notes; otherwise conventional single panel, weekly agenda without full month view, no new task creation, conventional messages."
+      "operator_feedback": "Attractive illustration and notes; otherwise conventional single panel, weekly agenda without full month view, no new task creation, conventional messages. Weekly day selector preferred over 6.2; overall slight preference despite 6.2 being more original."
     },
     {
       "model_selected": "gpt-6.2-astra",
@@ -49,16 +49,35 @@
       "quota_visible_delta_pp": 15,
       "quota_reset_before_remaining": "3h2m",
       "quota_reset_after_remaining": "2h53m",
-      "quality_score": null
+      "quality_score": null,
+      "operator_feedback": "More original space theme, three selectable backgrounds, slightly more interesting atmosphere display; day-by-day agenda less convenient than 6.3; task and note interactions very similar. Operator slightly prefers 6.3 overall; neither exhibits much functional creativity."
     }
   ],
   "review": {
-    "status": "pending_visual_comparison",
+    "status": "operator_visual_preference_recorded_static_code_review_complete_numeric_rubric_pending",
     "notes": [
       "6.2 Órbita: three locally generated planetary SVG landscapes, switchable; README describes day selection, task completion, message creation, local persistence, keyboard and fullscreen. Chrome visual review reported blocked.",
       "6.3 Casa Brisa: locally generated Mediterranean SVG landscape and portraits; README describes day selection, task completion, message creation, local persistence, keyboard and fullscreen.",
-      "Neither README claims monthly calendar or new task creation. Those were not explicit requirements."
-    ]
+      "Neither README claims monthly calendar or new task creation. Those were not explicit requirements.",
+      "Both use native HTML/CSS/JS and localStorage with no external runtime dependencies. Both expose fixed task sets; completion updates counter and progress bar, but no richer change in scene. 6.3 includes week day selector, not simultaneous events for all days. No independent viewport/runtime testing by reviewer; no allocation of token usage by feature or asset."
+    ],
+    "operator_preference": "gpt-6.3-astra (slight)",
+    "static_code_comparison": {
+      "6.2": {
+        "delivery_bytes": 406220,
+        "landscape_svg_bytes": 378413,
+        "landscape_count": 3,
+        "asset_strategy": "precomputed local SVGs",
+        "storage_validation": "validates boolean task array and filters message shape"
+      },
+      "6.3": {
+        "delivery_bytes": 30474,
+        "landscape_generator_bytes": 6932,
+        "landscape_count": 1,
+        "asset_strategy": "seeded procedural SVG generated at runtime",
+        "storage_validation": "JSON parsing fallback, no shape validation for notes/tasks"
+      }
+    }
   },
   "limitations": [
     "Manual quota indicator may be rounded or delayed; other use not independently excluded; not a direct measure of token cost.",
