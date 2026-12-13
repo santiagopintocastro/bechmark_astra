@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0b1019"><meta name="description" content="El panel de a bordo de la familia Vega. Una estación doméstica de ficción.">
+  <title>Órbita · Panel familiar</title>
+  <link rel="icon" type="image/svg+xml" href="orbita.svg"><link rel="stylesheet" href="panel.css"><script defer src="panel.js"></script>
+</head>
+<body>
+<header><div class="shell mast">
+  <div class="brand"><img src="orbita.svg" alt=""><b>ÓRBITA</b><span>Panel familiar</span></div>
+  <div class="crew"><div id="crew-faces" aria-hidden="true"></div><strong>Familia Vega</strong></div>
+  <button class="icon-btn full" id="fullscreen" aria-label="Activar pantalla completa" title="Pantalla completa"><i data-icon="expand"></i></button>
+</div></header>
+<main class="shell">
+  <div class="headline"><div><div class="station"><span class="bars" aria-hidden="true"></span> ESTACIÓN DOMÉSTICA &nbsp;/&nbsp; 07</div><h1>Panel de a bordo</h1></div><div class="status"><span></span>Sistema activo</div></div>
+  <div class="grid">
+    <section class="hero card" aria-label="Hora y observatorio">
+      <img class="landscape" id="landscape" src="hesperia.svg" alt="Un planeta anillado sobre las montañas cobrizas de Hesperia">
+      <div class="hero-clock"><div class="eyebrow"><i data-icon="clock"></i> HORA LOCAL</div><div class="clock"><time id="clock">18:42</time><small id="seconds" aria-hidden="true">00</small></div><p id="today">Martes, 14 de octubre</p></div>
+      <div class="art-bar"><div class="art-caption"><i data-icon="scan"></i><span id="scene-caption">01 / 03 <b>Valle de Hesperia</b></span></div><div class="arrows"><button id="prev-scene" aria-label="Ilustración anterior"><i data-icon="left"></i></button><button id="next-scene" aria-label="Ilustración siguiente"><i data-icon="right"></i></button></div></div>
+    </section>
+    <section class="card weather"><div class="module-head"><span class="mod-icon sky"><i data-icon="weather"></i></span><h2>Atmósfera</h2></div>
+      <div class="weather-main"><div><span class="temperature">19°</span><p>Parcialmente soleado</p></div>
+      <svg class="weather-art" aria-hidden="true" viewBox="0 0 100 85" fill="none"><g stroke="#ffc277" stroke-width="2.8" stroke-linecap="round"><path d="M66 4v5m0 43v6m27-27h6M38 31h-6m13-21 4 5m36 30 4 4m0-39-5 5"/><circle cx="66" cy="31" r="15" fill="#ffb772" stroke="none"/></g><path d="M23 70c-9 0-15-6-15-13s6-13 13-13c3-10 10-16 21-16 12 0 21 9 22 20 9-1 16 4 16 12 0 6-5 10-12 10Z" fill="#a2c3da" stroke="#1b2635" stroke-width="3"/><path d="M24 76h28m5 0h8" stroke="#748da9" stroke-width="2.5" stroke-linecap="round"/></svg></div>
+      <div class="sensors"><div><span><i data-icon="thermo"></i> Salón</span><strong>22,4<small> °C</small></strong></div><div><span><i data-icon="drop"></i> Humedad</span><strong>46<small> %</small></strong></div></div>
+    </section>
+    <section class="card agenda"><div class="module-head"><span class="mod-icon orange"><i data-icon="calendar"></i></span><h2>Agenda</h2><div class="day-control"><button aria-label="Día anterior" id="prev-day"><i data-icon="left"></i></button><span id="day">Hoy</span><button aria-label="Día siguiente" id="next-day"><i data-icon="right"></i></button></div></div><ol id="events" aria-live="polite"></ol></section>
+    <section class="card tasks"><div class="module-head"><span class="mod-icon mint"><i data-icon="checklist"></i></span><h2>Misiones</h2><span id="task-count" class="counter"></span></div><div id="task-list"></div><div class="progress-label"><span>Progreso del día</span><b id="progress-value"></b></div><div class="track"><span id="progress"></span></div></section>
+    <section class="card messages"><div class="module-head"><span class="mod-icon lilac"><i data-icon="message"></i></span><h2>Mensajes</h2><button class="add" id="compose" aria-label="Escribir un mensaje" title="Escribir un mensaje"><i data-icon="plus"></i></button></div><div id="message-list" tabindex="0" aria-label="Mensajes familiares"></div></section>
+  </div>
+  <footer><span><i data-icon="radio"></i> ÓRBITA OS <b>/</b> V.1.0</span><span class="footer-line"></span><span>DATOS DE DEMOSTRACIÓN</span></footer>
+</main>
+<dialog id="composer"><form id="message-form"><div class="dialog-head"><h2>Nuevo mensaje</h2><button type="button" class="icon-btn" id="cancel" aria-label="Cerrar"><i data-icon="close"></i></button></div><label for="sender">De</label><select id="sender" name="sender"><option>Leo</option><option>Inés</option><option>Noa</option><option>Álex</option></select><label for="body">Mensaje</label><textarea id="body" name="body" maxlength="160" rows="3" required placeholder="Escribe a la familia…"></textarea><button type="submit" class="submit">Publicar mensaje <i data-icon="send"></i></button></form></dialog>
+</body></html>
