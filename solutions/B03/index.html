@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Casa Brisa · Panel familiar</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="coast.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+<svg style="display:none" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="temp" viewBox="0 0 24 24"><path d="M9 13V5a3 3 0 0 1 6 0v8a5 5 0 1 1-6 0Z M12 9v8"/><circle cx="12" cy="17" r="1.25"/></symbol>
+  <symbol id="drop" viewBox="0 0 24 24"><path d="M12 2C10 6 5 10 5 14a7 7 0 0 0 14 0c0-4-5-8-7-12Z"/></symbol>
+  <symbol id="expand" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m6 0h5v-5"/></symbol>
+  <symbol id="shrink" viewBox="0 0 24 24"><path d="M4 9h5V4m6 0v5h5M4 15h5v5m6 0v-5h5"/></symbol>
+  <symbol id="calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7.5 3v4m9-4v4M3 10h18M8 14h.1m3.9 0h.1m3.9 0h.1M8 17.5h.1m3.9 0h.1"/></symbol>
+  <symbol id="task" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="m7.5 12 3 3 6-6"/></symbol>
+  <symbol id="chat" viewBox="0 0 24 24"><path d="M21 11.5a9.3 8.5 0 0 1-12 8.1L3 21l1.5-5A9.3 8.5 0 1 1 21 11.5Z"/><path d="M8 12h.1m3.9 0h.1m3.9 0h.1"/></symbol>
+  <symbol id="left" viewBox="0 0 24 24"><path d="m14.5 6-6 6 6 6"/></symbol>
+  <symbol id="right" viewBox="0 0 24 24"><path d="m9.5 6 6 6-6 6"/></symbol>
+  <symbol id="add" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="tick" viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></symbol>
+</svg>
+<header>
+  <svg class="logo" viewBox="0 0 48 48" aria-hidden="true">
+    <path fill="#ed6b49" d="M4 20Q2 17 6 14L20 3Q24 0 28 3l7 6V6q0-2 2-2h3q2 0 2 2v9l2 2q2 3-2 5v17q0 6-6 6H12q-6 0-6-6V22Z"/>
+    <path fill="#fffbed" d="M24 35C4 22 20 14 24 22c5-8 20 0 0 13"/>
+  </svg>
+  <h1>Casa Brisa</h1>
+  <div id="family"></div>
+  <div class="room"><span>Salón</span><svg class="icon"><use href="#temp"/></svg>22°<svg class="icon"><use href="#drop"/></svg>48%</div>
+  <button class="round" id="full" aria-label="Pantalla completa"><svg class="icon"><use href="#expand"/></svg></button>
+</header>
+<main>
+  <section class="hero" aria-label="Hoy">
+    <div id="coast" role="img" aria-label="Faro entre pinos y flores junto a una bahía mediterránea"></div>
+    <div class="clock"><time id="clock">08:42</time><h2>Miércoles, 14 de mayo</h2></div>
+    <div class="weather">
+      <div class="degrees">
+        <svg viewBox="0 0 84 68" aria-hidden="true">
+          <g transform="translate(32 31)" stroke="#f6a422" stroke-width="4.3" stroke-linecap="round">
+            <path d="M0-28v6M0 22v6M-28 0h6M22 0h6M-20-20l4 4M16 16l4 4M-20 20l4-4M16-16l4-4"/>
+            <circle r="17" fill="#ffbe30" stroke="none"/>
+          </g>
+          <path fill="#88b9c3" opacity=".45" d="M31 65a12 12 0 0 1 0-24 19 19 0 0 1 37 0 12 12 0 1 1 1 24Z"/>
+          <path fill="#fff" d="M31 61a12 12 0 0 1 0-24 19 19 0 0 1 37 0 12 12 0 1 1 1 24Z"/>
+        </svg>21°
+      </div>
+      <strong>Sol y nubes</strong>
+      <div class="range">↑ 24° &nbsp; ↓ 15°</div>
+    </div>
+  </section>
+  <section class="card calendar">
+    <div class="heading">
+      <svg class="icon"><use href="#calendar"/></svg><h2>Agenda</h2>
+      <button id="today" hidden>Hoy</button>
+      <button class="round" id="prev" aria-label="Día anterior"><svg class="icon"><use href="#left"/></svg></button>
+      <button class="round" id="next" aria-label="Día siguiente"><svg class="icon"><use href="#right"/></svg></button>
+    </div>
+    <div id="week" aria-label="Días de la semana"></div>
+    <div id="events" aria-live="polite"></div>
+  </section>
+  <section class="card tasks">
+    <div class="heading"><svg class="icon"><use href="#task"/></svg><h2>Tareas</h2><span id="count" aria-live="polite"></span></div>
+    <div class="bar"><div id="progress"></div></div>
+    <div id="list"></div>
+  </section>
+  <section class="card messages">
+    <div class="heading"><svg class="icon"><use href="#chat"/></svg><h2>Mensajes</h2>
+      <button class="round" id="new" aria-label="Escribir mensaje"><svg class="icon"><use href="#add"/></svg></button>
+    </div>
+    <div id="notes" aria-live="polite"></div>
+  </section>
+</main>
+<dialog id="compose">
+  <form>
+    <div class="heading"><h2>Nuevo mensaje</h2><button type="button" class="round" id="close" aria-label="Cerrar"><svg class="icon"><use href="#add"/></svg></button></div>
+    <label>De<select id="author"></select></label>
+    <label>Mensaje<textarea required maxlength="90" rows="3" placeholder="Escribe algo para la familia…" autofocus></textarea></label>
+    <button class="send">Dejar mensaje</button>
+  </form>
+</dialog>
+</body>
+</html>
