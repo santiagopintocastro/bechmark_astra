@@ -1,0 +1,68 @@
+{
+  "challenge": "B01AR",
+  "source": "Operator-provided CLI summaries and manual quota snapshots; submission trees and READMEs independently reviewed; raw traces not inspected",
+  "client_version": "codex-cli 0.177.3",
+  "reasoning_effort": "high",
+  "baseline_sha": "67b4cd64b79c83d77ece875091a25304e9e163fc",
+  "image_sha256_reported": "d3ab5b877e8dcdf7baaa383e4cc2d37fdc26e2a6a383d258f42f5f6e3886c1e0",
+  "image_git_blob_sha_both": "19f9c83a1fa7956e4ed76c42e09921bc37eec153",
+  "run_order": [
+    "6.3",
+    "6.2"
+  ],
+  "runs": [
+    {
+      "model_selected": "gpt-6.3-astra",
+      "model_reported": null,
+      "status": "completed",
+      "wall_seconds": 408.515,
+      "input_tokens": 1059421,
+      "cached_input_tokens": 1000064,
+      "output_tokens": 14157,
+      "reasoning_tokens": null,
+      "total_tokens": 1073578,
+      "usage_complete": true,
+      "submission_sha": "f12ad15f82257e01e6ccefeff44ddbd8fb5eb505",
+      "published": true,
+      "quota_before_remaining_percent": 100,
+      "quota_after_remaining_percent": 93,
+      "quota_visible_delta_pp": 7,
+      "quota_reset_before_remaining": "5h0m",
+      "quota_reset_after_remaining": "4h10m",
+      "quality_score": null
+    },
+    {
+      "model_selected": "gpt-6.2-astra",
+      "model_reported": null,
+      "status": "completed",
+      "wall_seconds": 463.223,
+      "input_tokens": 1210795,
+      "cached_input_tokens": 1184896,
+      "output_tokens": 17983,
+      "reasoning_tokens": null,
+      "total_tokens": 1228778,
+      "usage_complete": true,
+      "submission_sha": "5cc64a9d84c6aa6417544b59c3f71303619d28e2",
+      "published": true,
+      "quota_before_remaining_percent": 93,
+      "quota_after_remaining_percent": 69,
+      "quota_visible_delta_pp": 24,
+      "quota_reset_before_remaining": "4h10m",
+      "quota_reset_after_remaining": null,
+      "quality_score": null
+    }
+  ],
+  "review": {
+    "status": "pending_visual_and_runtime_comparison",
+    "notes": [
+      "Both delivered identical input image Git blob, local standalone browser components, calibrated intermediate pose near 21 degrees, fixed rear camera, lid texture projected from reference, 0 to 110 degree motion and reversal.",
+      "6.2 uses WebGL and a critical damping spring; includes angle slider and reference pose button; optional Node/Playwright/Chrome validation.",
+      "6.3 uses CPU rasterizer and homography; includes Node validation with synthetic logo marker; reports inspecting local renders, browser unavailable. Inner surface omitted.",
+      "These descriptions are from delivery READMEs and file listings, not independent runtime validation."
+    ]
+  },
+  "limitations": [
+    "Manual quota values are rounded/possibly delayed; the reported reset countdown shifts 50 minutes during a run lasting under 7 minutes, so timing consistency and attribution cannot be established. Raw snapshots contain apparent typo 93%b interpreted as 93%.",
+    "Single matched pair. No independent quality score yet. B01AR differs from original B01A."
+  ]
+}
