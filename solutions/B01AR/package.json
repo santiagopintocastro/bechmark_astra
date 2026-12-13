@@ -1,0 +1,6 @@
+{
+  "name": "b01ar-laptop-viewer",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node validate.cjs" }
+}
