@@ -1,0 +1,6 @@
+Resuelve exclusivamente este reto. Toma las decisiones de diseño y producto de forma autónoma. No consultes otras ramas, soluciones, resultados ni RUBRIC.md. No busques inspiración externa.
+
+# B03 — Creativity and visual development
+Build a visually compelling family dashboard for a living-room TV and smaller digital display. Include calendar, weather/room conditions, family messages, tasks and a photo or illustration area. Use fictional data. Choose visual style, layout and interaction yourself; prioritize a distinctive coherent design, readability from a distance, and responsive layouts. No real services or external assets at runtime. Provide working browser demo and launch command. No backend. Deliver solutions/B03/ only. Target 8 minutes.
+
+Entrega una demo web funcional con index.html y README.md dentro de solutions/B03/. Usa HTML, CSS, JavaScript y recursos locales generados mediante código; no dependas de servicios, recursos remotos ni APIs de pago. Debe funcionar con un servidor HTTP local sencillo, sin compilación. Utiliza exclusivamente datos ficticios. Incluye una comprobación básica y las limitaciones conocidas. Prioriza el diseño y la experiencia visual frente a explicaciones extensas. No hagas commit, push ni merge: el lanzador guardará la entrega. No inventes métricas. Límite objetivo: 8 minutos.
