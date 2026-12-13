@@ -1,0 +1,3 @@
+Quiero que en casa usemos menos el móvil. Hazme algo que nos ayude, que podamos utilizar de verdad.
+
+Entrega un pequeño prototipo web funcional con index.html y README.md dentro de solutions/B05/. Debe funcionar localmente en un navegador, sin compilación, servicios externos, APIs de pago ni recursos remotos en ejecución. Utiliza solo datos ficticios. Trabaja únicamente en ese directorio. No consultes otros retos, rúbricas, resultados, ramas ni soluciones anteriores. No solicites aclaraciones. Documenta cómo probarlo y las limitaciones reales. No hagas commit, push ni merge: el lanzador guardará la entrega. No inventes resultados de pruebas. Dispones de hasta 8 minutos.
