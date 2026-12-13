@@ -1,0 +1,61 @@
+{
+  "challenge": "B02",
+  "source": "Operator-provided CLI summaries; private patches, final reports and raw traces not inspected",
+  "client_version": "codex-cli 0.177.3",
+  "reasoning_effort": "high",
+  "prompt_sha256": "d18c802c01903111cf105cd685e8405ded12046d7104f3bacd2835ce2dddbe7e",
+  "baseline": "Same pinned private source revision; identifier withheld",
+  "run_order": [
+    "6.2",
+    "6.3"
+  ],
+  "runs": [
+    {
+      "model_selected": "gpt-6.2-astra",
+      "status": "completed",
+      "wall_seconds": 93.359,
+      "input_tokens": 334680,
+      "cached_input_tokens": 310400,
+      "output_tokens": 2818,
+      "reasoning_tokens": null,
+      "total_tokens": 337498,
+      "usage_complete": true,
+      "baseline_tests_passed": 32,
+      "patch_saved": true,
+      "changes_present": true,
+      "published": false,
+      "quota_before_remaining_percent": 69,
+      "quota_after_remaining_percent": 62,
+      "quota_visible_delta_pp": 7,
+      "quality_score": null
+    },
+    {
+      "model_selected": "gpt-6.3-astra",
+      "status": "completed",
+      "wall_seconds": 100.682,
+      "input_tokens": 486214,
+      "cached_input_tokens": 462208,
+      "output_tokens": 2629,
+      "reasoning_tokens": null,
+      "total_tokens": 488843,
+      "usage_complete": true,
+      "baseline_tests_passed": 32,
+      "patch_saved": true,
+      "changes_present": true,
+      "published": false,
+      "quota_before_remaining_percent": 62,
+      "quota_after_remaining_percent": 59,
+      "quota_visible_delta_pp": 3,
+      "quality_score": null
+    }
+  ],
+  "review": {
+    "status": "pending_private_patch_and_regression_verification",
+    "notes": [
+      "Both runs completed and saved local changes. Baseline tests passed for both. Existence, severity and correctness of claimed defects/fixes and post-fix test results remain unverified. No private source, paths, findings or patches published."
+    ]
+  },
+  "limitations": [
+    "Single matched pair. Quota snapshots may be rounded or delayed; no verified cost attribution. Reasoning tokens unavailable."
+  ]
+}
