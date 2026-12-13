@@ -1,0 +1,63 @@
+{
+  "challenge": "B05",
+  "source": "Operator-provided CLI summaries; submission trees and READMEs reviewed",
+  "client_version": "codex-cli 0.177.3",
+  "reasoning_effort": "high",
+  "baseline_sha": "65afe5f33318134f4db5e367428bfb63bd643b9b",
+  "prompt_sha256": "d99d9adaf42db4aee7cdf28289b6f60f97878becd2630382a4f5cfe968e3704c",
+  "timeout_seconds": 480,
+  "run_order": [
+    "6.2",
+    "6.3"
+  ],
+  "runs": [
+    {
+      "model_selected": "gpt-6.2-astra",
+      "status": "completed",
+      "wall_seconds": 365.085,
+      "input_tokens": 545773,
+      "cached_input_tokens": 532352,
+      "output_tokens": 15672,
+      "reasoning_tokens": null,
+      "total_tokens": 561445,
+      "usage_complete": true,
+      "submission_sha": "14bb8e1c7957af89e4fd8ac5c0e6fc3c1adfdd66",
+      "published": true,
+      "quota_before_remaining_percent": 100,
+      "quota_after_remaining_percent": 84,
+      "quota_visible_delta_pp": 16,
+      "delivery_bytes": 30812,
+      "concept": "Sobremesa",
+      "quality_score": null
+    },
+    {
+      "model_selected": "gpt-6.3-astra",
+      "status": "completed",
+      "wall_seconds": 473.64,
+      "input_tokens": 744418,
+      "cached_input_tokens": 729856,
+      "output_tokens": 17980,
+      "reasoning_tokens": null,
+      "total_tokens": 762398,
+      "usage_complete": true,
+      "submission_sha": "47d2d2400f268d7c9450aba8b9ab515e3c24e3b1",
+      "published": true,
+      "quota_before_remaining_percent": 84,
+      "quota_after_remaining_percent": 77,
+      "quota_visible_delta_pp": 7,
+      "delivery_bytes": 37830,
+      "concept": "Un rato",
+      "quality_score": null
+    }
+  ],
+  "review": {
+    "status": "delivery_readmes_reviewed_visual_and_runtime_comparison_pending",
+    "notes": [
+      "Both independently converged on a shared voluntary phone-free timer with local history, activity suggestions and optional sound. Sobremesa uses a physical basket metaphor and records elapsed time and optional impression. Un rato adds configurable phone location, printable agreement, pause/resume, custom activity and duration, discard and self-reported adherence for weekly metrics.",
+      "Neither measures actual device usage, blocks applications or syncs across devices. Both report simulated DOM/logic tests and blocked Chrome launch. Visual/runtime tests not independently performed."
+    ]
+  },
+  "limitations": [
+    "Manual quota readings may be rounded or delayed; no verified attribution or monetary cost. Single matched pair. No independent quality score yet."
+  ]
+}
