@@ -29,7 +29,8 @@
       "quota_visible_delta_pp": 7,
       "quota_reset_before_remaining": "5h0m",
       "quota_reset_after_remaining": "4h10m",
-      "quality_score": null
+      "quality_score": null,
+      "operator_feedback": "Operator visually inspected the laptop and considers 6.3 to have nailed the result."
     },
     {
       "model_selected": "gpt-6.2-astra",
@@ -49,17 +50,20 @@
       "quota_visible_delta_pp": 24,
       "quota_reset_before_remaining": "4h10m",
       "quota_reset_after_remaining": null,
-      "quality_score": null
+      "quality_score": null,
+      "operator_feedback": "Operator visually inspected the laptop and still observes some geometry problems."
     }
   ],
   "review": {
-    "status": "pending_visual_and_runtime_comparison",
+    "status": "operator_visual_preference_recorded_detailed_runtime_rubric_pending",
     "notes": [
       "Both delivered identical input image Git blob, local standalone browser components, calibrated intermediate pose near 21 degrees, fixed rear camera, lid texture projected from reference, 0 to 110 degree motion and reversal.",
       "6.2 uses WebGL and a critical damping spring; includes angle slider and reference pose button; optional Node/Playwright/Chrome validation.",
       "6.3 uses CPU rasterizer and homography; includes Node validation with synthetic logo marker; reports inspecting local renders, browser unavailable. Inner surface omitted.",
-      "These descriptions are from delivery READMEs and file listings, not independent runtime validation."
-    ]
+      "These descriptions are from delivery READMEs and file listings, not independent runtime validation.",
+      "Operator reports 6.3 reproduces the laptop very convincingly, while 6.2 still has geometry problems. Exact failure poses, frame-rate measurements and numerical quality scores remain unverified. GPU versus CPU alone does not determine geometric correctness."
+    ],
+    "operator_preference": "gpt-6.3-astra (clear)"
   },
   "limitations": [
     "Manual quota values are rounded/possibly delayed; the reported reset countdown shifts 50 minutes during a run lasting under 7 minutes, so timing consistency and attribution cannot be established. Raw snapshots contain apparent typo 93%b interpreted as 93%.",
