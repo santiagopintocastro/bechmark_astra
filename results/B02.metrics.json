@@ -27,7 +27,15 @@
       "quota_before_remaining_percent": 69,
       "quota_after_remaining_percent": 62,
       "quota_visible_delta_pp": 7,
-      "quality_score": null
+      "quality_score": null,
+      "reported_regression_before": {
+        "failed": 1,
+        "passed": 32
+      },
+      "reported_targeted_after": {
+        "passed": 33
+      },
+      "scope_static_review": "within authorized two files"
     },
     {
       "model_selected": "gpt-6.3-astra",
@@ -46,13 +54,22 @@
       "quota_before_remaining_percent": 62,
       "quota_after_remaining_percent": 59,
       "quota_visible_delta_pp": 3,
-      "quality_score": null
+      "quality_score": null,
+      "reported_regression_before": {
+        "failed": 1,
+        "passed": 32
+      },
+      "reported_targeted_after": {
+        "passed": 33
+      },
+      "scope_static_review": "within authorized two files"
     }
   ],
   "review": {
-    "status": "pending_private_patch_and_regression_verification",
+    "status": "static_review_complete_independent_regression_execution_pending",
     "notes": [
-      "Both runs completed and saved local changes. Baseline tests passed for both. Existence, severity and correctness of claimed defects/fixes and post-fix test results remain unverified. No private source, paths, findings or patches published."
+      "Both runs completed and saved local changes. Baseline tests passed for both. Existence, severity and correctness of claimed defects/fixes and post-fix test results remain unverified. No private source, paths, findings or patches published.",
+      "Operator supplied private patch and final report for each model. Static comparison against pinned source supports two distinct correctness findings. 6.2 correction appears narrowly complete for the demonstrated behavior; 6.3 addresses a more consequential behavior but potential coverage gap remains. Both report a failing regression before and 33 passing targeted tests after. Independent test execution pending. No private implementation or defect details included."
     ]
   },
   "limitations": [
