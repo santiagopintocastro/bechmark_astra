@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Un rato · Tiempo juntos sin móvil</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
+</head>
+<body>
+<svg style="display:none" xmlns="http://www.w3.org/2000/svg">
+<symbol id="history" viewBox="0 0 24 24"><path d="M3 11a9 9 0 1 1 2 7M3 5v6h6m3-4v6l4 2"/></symbol>
+<symbol id="pen" viewBox="0 0 24 24"><path d="m4 15 13-13 5 5L9 20l-6 1zm10-10 5 5"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M20 10q0 5-8 12-8-7-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+<symbol id="shuffle" viewBox="0 0 24 24"><path d="M2 6c11 0 8 12 18 12m-3-3 4 3-4 3M2 18q4 0 7-4m6-6q1-2 5-2m-3-3 4 3-4 3"/></symbol>
+<symbol id="bell" viewBox="0 0 24 24"><path d="M4 17h16q-2-2-2-7a6 6 0 0 0-12 0q0 5-2 7Zm6 3q2 3 4 0M12 2v2"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" d="M6 4q0-2 2-1l13 8q2 1 0 2L8 21q-2 1-2-1Z"/></symbol>
+<symbol id="spark" viewBox="0 0 24 24"><path d="M10 5Q9 13 2 14q7 1 8 8 1-7 8-8-7-1-8-9ZM19 1v7m-3.5-3.5h7"/></symbol>
+</svg>
+<header><div class="wrap bar">
+<div class="brand"><svg aria-hidden="true" viewBox="0 0 60 48" width="52" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" fill="none">
+<path d="M10 39a20 20 0 0 1 40 0" fill="#ffc554"/><path d="M3 39q26 2 54 0M30 11V3M16 14l-4-7m-5 17-5-4m42-6 4-7m5 17 5-4M23 29v2m14-2v2m-10 2q3 4 6 0"/></svg>Un rato</div>
+<nav><button id="past"><svg><use href="#history"/></svg>Historial</button><button id="guide" aria-label="Cómo funciona"><span class="question">?</span><span class="long">Cómo funciona</span></button></nav>
+</div></header>
+<main class="wrap">
+<p id="warning" role="status" hidden></p>
+<div id="setup">
+<section class="hero">
+<div><h1>Menos móvil,<br>más <span>nosotros.<svg viewBox="0 0 300 18" preserveAspectRatio="none"><path fill="#f3b644" d="M2 12Q118-7 292 6Q308 10 291 12Q145 5 8 18Q-1 18 2 12"/></svg></span></h1>
+<p>Preparad un rato sin pantallas para disfrutar en casa.</p></div>
+<img src="sobremesa.svg" alt="" width="550" height="250">
+</section>
+<section class="panel">
+<div class="options">
+<h2 id="what"><b>1</b> ¿Qué os apetece hacer?</h2>
+<div id="plans" class="choices" role="group" aria-labelledby="what">
+<button aria-pressed="true"><svg viewBox="0 0 56 48">
+<path fill="#ffcc68" d="M35 21q17-1 17 11 0 5-4 8l2 6-9-3q-16 2-17-10Z"/>
+<path fill="#a2d4bf" d="M5 19C5 0 40-2 41 18q1 14-21 14L9 38l2-9q-6-4-6-10Z"/>
+<path d="M15 19h.5m7 0h.5m7 0h.5" stroke-width="4"/></svg>Charlar</button>
+<button aria-pressed="false"><svg viewBox="0 0 56 48"><path d="M14 23q-4-8 6-9-1-10 9-6 8-5 10 4 8 1 4 11" fill="#ffce6b"/><path d="M20 21q-2-6 5-6 6-8 8 4m4-1q6-10 13-13M45 3l8 3" /><path d="M21 39v5h15v-5M6 21q2 20 22 20 21 0 23-20Z" fill="#f69976"/><path d="M9 27h39"/></svg>Comer</button>
+<button aria-pressed="false"><svg viewBox="0 0 56 48"><g transform="rotate(-13 23 24)"><rect x="7" y="6" width="29" height="31" rx="6" fill="#c6b7ed"/><path stroke-width="5" d="M15 14h.1M22 21h.1M28 29h.1"/></g><g transform="rotate(12 38 32)"><rect x="25" y="18" width="25" height="25" rx="5" fill="#ffca62"/><path stroke-width="4" d="M32 25h.1m11 0h.1m-11 11h.1m11 0h.1"/></g></svg>Jugar</button>
+<button aria-pressed="false"><svg viewBox="0 0 56 48"><path d="M29 40Q3 32 10 7q23 3 19 33Z" fill="#ffce73"/><path d="M28 40Q20 11 49 5q3 28-21 35Z" fill="#89c5a6"/><path d="M28 44q1-14 13-27M20 21l6 10M5 43l9-1m27-2 10 1"/></svg>Relajarse</button>
+<button aria-pressed="false"><svg viewBox="0 0 56 48"><path d="M10 34 36 7l12 11-27 26-15 2Z" fill="#f6bf55"/><path d="M10 34 6 46l15-2Z" fill="#ffe4c1"/><path d="m33 10 6-6q4-3 9 2t2 8l-5 6Z" fill="#f58e78"/><path d="M16 39 38 16M8 41l4 4" /></svg>Otro plan</button>
+</div>
+<h2 id="howlong"><b>2</b> ¿Cuánto tiempo?</h2>
+<div id="times" class="choices" role="group" aria-labelledby="howlong">
+<button>10 min</button><button>20 min</button><button>30 min</button><button>45 min</button><button>Otro <svg><use href="#pen"/></svg></button>
+</div>
+<div class="place"><svg><use href="#pin"/></svg><span>Móviles</span><button id="location"><span></span><svg><use href="#pen"/></svg></button></div>
+</div>
+<aside>
+<div class="tag"><svg><use href="#spark"/></svg> Idea para este rato</div>
+<p class="idea"></p>
+<button id="again"><svg><use href="#shuffle"/></svg>Otra idea</button>
+<button class="primary" id="start"><svg><use href="#play"/></svg><span></span></button>
+<div id="soundSlot"></div>
+</aside>
+</section>
+<div class="summary"><button id="week"></button><button id="print"><svg viewBox="0 0 24 24"><path d="M6 8V3h12v5M6 17H3V8h18v9h-3M6 14h12v7H6Zm11-3h1"/></svg>Imprimir acuerdo</button></div>
+</div>
+<section id="session" hidden></section>
+<div id="printable"></div>
+</main>
+<dialog aria-labelledby="title"><div id="inside"></div><button id="close" aria-label="Cerrar">×</button></dialog>
+</body></html>
