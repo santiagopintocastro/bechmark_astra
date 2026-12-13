@@ -1,0 +1,3 @@
+Resuelve exclusivamente el reto de challenges/B01AR.md. Utiliza la imagen adjunta y el archivo original solutions/B01AR/laptop.png, que son el mismo PNG. La imagen representa una pose intermedia aproximada: el recorrido solicitado es de 0° a 110°, no de 0° a 10°. Conserva el logotipo original, la cámara trasera y la geometría física.
+
+Trabaja únicamente en la rama actual y en solutions/B01AR/. No consultes otras ramas, soluciones, resultados ni RUBRIC.md. No solicites aclaraciones ni utilices servicios externos de pago. No hagas commit, push ni merge: el lanzador guardará la entrega. Entrega instrucciones de arranque local, validación básica y limitaciones conocidas. No inventes métricas. Límite objetivo: 8 minutos.
